@@ -34,7 +34,7 @@ def get_flow_status(flow):
             "bg_color": "#FF0000",
             "text": "Extremely Low - Salmon Endangered",
             "blink": True,
-            "blink_speed": "2s",  # Blinks once every 2 seconds (0 - 62.5 CFS)
+            "blink_speed": "1s",  # Blinks once every 2 seconds (0 - 62.5 CFS)
             "range_min": 0,
             "range_max": 62.5
         }
@@ -43,7 +43,7 @@ def get_flow_status(flow):
             "bg_color": "#FFBF00",
             "text": "Critically Low - Withdrawals Reduced",
             "blink": True,
-            "blink_speed": "4s",  # Blinks once every 4 seconds (62.5 - 120 CFS)
+            "blink_speed": "1s",  # Blinks once every 4 seconds (62.5 - 120 CFS)
             "range_min": 62.5,
             "range_max": 120
         }
@@ -52,7 +52,7 @@ def get_flow_status(flow):
             "bg_color": "#CC9900",  # Dark Yellow
             "text": "Low Flow - Conserve Water",
             "blink": False,
-            "blink_speed": "2s",
+            "blink_speed": "1s",
             "range_min": 120,
             "range_max": 238
         }
